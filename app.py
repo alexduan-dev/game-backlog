@@ -3,7 +3,8 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "My game Backlog"
+    games = ["GTA6","Minecraft","Fortnite","Call Of Duty"]
+    return ", ".join(games)
 
 
 @app.route("/about")
